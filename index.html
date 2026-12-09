@@ -12,7 +12,12 @@
 <link rel="icon" type="image/svg+xml" href="favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>@font-face{font-family:Inter;font-style:normal;font-display:swap;font-weight:100 900;src:url(fonts/inter-latin-ext-wght-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
-@font-face{font-family:Inter;font-style:normal;font-display:swap;font-weight:100 900;src:url(fonts/inter-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}</style>
+@font-face{font-family:Inter;font-style:normal;font-display:swap;font-weight:100 900;src:url(fonts/inter-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid #ff6a5c;outline-offset:3px}
+.btn.red,button.go{background:var(--redbtn)!important}
+#smf .fe{display:block;color:#ff6a5c;font-size:13px;margin:6px 0 0;min-height:0}
+#smf .bad{border-color:#ff6a5c!important}
+#smf .ok-in{border-color:#3a8f5c!important}
+</style>
 <style>
 :root{
   --bg:#F4F1EC; --bg2:#EBE6DE; --card:#FFFFFF; --ink:#1C1917; --muted:#78716C; --line:#DDD6CC;
@@ -228,7 +233,7 @@ nav .slot{width:120px;height:28px}
 .bub.r{border-radius:20px 20px 6px 20px}
 .bub b{display:block;font-size:12px;color:var(--muted);font-weight:600;margin-top:6px}
 .bub .who{display:flex;align-items:center;gap:8px;margin-bottom:6px;font-size:12.5px;font-weight:700}
-.bub .av{width:22px;height:22px;border-radius:50%;background:var(--redsoft);color:var(--red);display:grid;place-items:center;font-size:11px;font-weight:800}
+.bub .av{width:22px;height:22px;border-radius:50%;background:var(--redsoft);color:var(--red);display:grid;place-items:center;font-size:12px;font-weight:800}
 .bub.stat{border-radius:16px;font-weight:600}
 .bub.stat i{font-style:normal;color:var(--red);font-weight:800;font-size:18px;letter-spacing:-.02em;display:block}
 @keyframes float{0%,100%{transform:translate3d(0,0,0) rotate(var(--rot,0deg))}50%{transform:translate3d(0,-12px,0) rotate(calc(var(--rot,0deg) * -1))}}
@@ -308,13 +313,13 @@ figure.q{animation:float 9s ease-in-out infinite}figure.q:nth-child(2){animation
 .case.ytc{background:linear-gradient(135deg,#fff 0%,#fdecea 100%)}
 .case .hd{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:16px}
 .case .who{font-weight:800;font-size:1.2rem;display:flex;align-items:center;gap:8px}
-.case .plat{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:4px 9px;border-radius:999px;color:#fff}
+.case .plat{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:4px 9px;border-radius:999px;color:#fff}
 .igc .plat{background:linear-gradient(90deg,#f58529,#dd2a7b,#8134af)}.ytc .plat{background:#ff0033}
 .case .gr{font-weight:800;color:#fff;background:var(--red);border-radius:999px;padding:5px 12px;font-size:.95rem;white-space:nowrap}
 .pair{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px}
 .pair .arr{color:var(--red);font-size:1.5rem;font-weight:700}
 .pf{border-radius:18px;overflow:hidden;background:#fff;position:relative;box-shadow:0 10px 30px -14px rgba(0,0,0,.25);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,sans-serif}
-.pf .tag{position:absolute;top:8px;left:8px;font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:3px 7px;border-radius:6px;background:rgba(0,0,0,.6);color:#fff;z-index:2}
+.pf .tag{position:absolute;top:8px;left:8px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:3px 7px;border-radius:6px;background:rgba(0,0,0,.6);color:#fff;z-index:2}
 .pf.bf{filter:saturate(.25);opacity:.8}
 .pf.af .tag{background:var(--red)}
 .av{border-radius:50%;flex:0 0 auto;position:relative;overflow:hidden}
@@ -327,7 +332,7 @@ figure.q{animation:float 9s ease-in-out infinite}figure.q:nth-child(2){animation
 .ig .av i{border:3px solid #fff;background:linear-gradient(135deg,#222,#555);font-size:20px}
 .ig .av img{inset:3px;width:calc(100% - 6px);height:calc(100% - 6px);border:3px solid #fff}
 .ig .un{font-weight:700;font-size:14px;display:flex;align-items:center;gap:4px}
-.ig .vf{width:13px;height:13px;border-radius:50%;background:#0095f6;display:inline-grid;place-items:center;color:#fff;font-size:9px}
+.ig .vf{width:13px;height:13px;border-radius:50%;background:#0095f6;display:inline-grid;place-items:center;color:#fff;font-size:12px}
 .ig .st{margin-top:4px}.ig .st b{font-size:20px;font-weight:700;letter-spacing:-.01em}.ig .st span{font-size:13px;color:#262626;margin-left:4px}
 .ig .btns{display:flex;gap:6px;margin-top:12px}.ig .btns span{flex:1;text-align:center;font-size:12px;font-weight:600;border-radius:8px;padding:7px 0}
 .ig .fo{background:#0095f6;color:#fff}.ig .ms{background:#efefef;color:#000}
@@ -421,7 +426,7 @@ body{background:transparent}
 .hstats b{font-size:clamp(2rem,4.4vw,3.4rem);font-weight:800;letter-spacing:-.04em;line-height:1;color:var(--ink)}
 .hstats div:first-child b{color:var(--red)}
 .hstats span{font-size:13.5px;color:var(--ink);font-weight:700;margin-top:6px;white-space:nowrap}
-@media(max-width:600px){.hstats{gap:14px}.hstats span{font-size:11px;white-space:normal;text-align:center}}
+@media(max-width:600px){.hstats{gap:14px}.hstats span{font-size:12px;white-space:normal;text-align:center}}
 #volume .counter .eq{align-self:flex-start;line-height:1.15;font-size:clamp(2.4rem,4.6vw,3.6rem);font-weight:300;color:var(--red2)}
 #volume .copy p{max-width:400px;margin-left:auto;margin-right:auto}
 
@@ -471,12 +476,12 @@ body{background:transparent}
 .bp video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .bp.r .bav{filter:saturate(.75);box-shadow:0 30px 70px -40px rgba(28,25,23,.5);transform:scale(.94) rotate(-1deg)}
 .bp.e .bav{box-shadow:0 40px 90px -36px rgba(226,86,74,.45),0 0 0 2px var(--red);transform:rotate(.6deg)}
-.bp .tag{position:absolute;top:12px;left:12px;display:flex;align-items:center;gap:6px;font-size:11px;font-weight:800;letter-spacing:.12em;padding:5px 10px;border-radius:999px;color:#fff;backdrop-filter:blur(6px);background:rgba(0,0,0,.5)}
+.bp .tag{position:absolute;top:12px;left:12px;display:flex;align-items:center;gap:6px;font-size:12px;font-weight:800;letter-spacing:.12em;padding:5px 10px;border-radius:999px;color:#fff;backdrop-filter:blur(6px);background:rgba(0,0,0,.5)}
 .bp .te{background:var(--red);letter-spacing:.04em;font-size:12px}.bp .te img{height:13px;width:auto;filter:brightness(0) invert(1)}
 .barr{font-size:28px;color:var(--red);font-weight:700}
 @media(max-width:700px){.bap{gap:10px}.barr{font-size:18px}.ba3{gap:36px}.bp .bav{border-radius:14px}}
 </style>
-<style>:root{--bg:#000;--bg2:#0b0b0c;--card:#161617;--ink:#f5f5f7;--muted:#86868b;--line:#2a2a2c;--red:#e2564a;--red2:#ff6a5c;--redsoft:#2a1614;color-scheme:dark}
+<style>:root{--bg:#000;--bg2:#0b0b0c;--card:#161617;--ink:#f5f5f7;--muted:#86868b;--line:#2a2a2c;--red:#e2564a;--redbtn:#cc3a2e;--red2:#ff6a5c;--redsoft:#2a1614;color-scheme:dark}
 body{background:#000!important;color:#f5f5f7}
 h2{font-family:Inter,-apple-system,sans-serif!important;font-weight:700!important;letter-spacing:-.04em!important}
 .bgfx{display:none!important}
@@ -497,10 +502,10 @@ body>*:last-child{background:#141416}
 .dhero .hero{flex:1;display:flex;flex-direction:column;align-items:center;text-align:center;padding:28px 24px 0}
 .dhero .eyebrow{font-size:17px;font-weight:600;color:#e2564a;letter-spacing:.01em}
 .dhero h1{font-size:clamp(44px,6.6vw,96px);font-weight:700;letter-spacing:-.045em;line-height:1.02;margin-top:10px}
-.dhero h1 .dim{color:#6e6e73}
+.dhero h1 .dim{color:#86868b}
 .dhero .sub{max-width:620px;font-size:21px;line-height:1.45;color:#a1a1a6;margin-top:22px;font-weight:500}
 .dhero .btns{display:flex;gap:14px;margin-top:30px}
-.dhero .b1{background:#e2564a;color:#fff;padding:14px 26px;border-radius:980px;font-weight:600;font-size:16px}
+.dhero .b1{background:#cc3a2e;color:#fff;padding:14px 26px;border-radius:980px;font-weight:600;font-size:16px}
 .dhero .b2{color:#2997ff;padding:14px 10px;font-size:16px;font-weight:500}
 .dhero .dhreel{transform:none;background:none;position:relative;display:flex;gap:22px;align-items:center;justify-content:center;margin-top:28px}
 .dhero .dhph{width:132px;border-radius:30px;overflow:hidden;background:#111;border:6px solid #1c1c1e;box-shadow:0 40px 80px rgba(0,0,0,.6)}
@@ -519,7 +524,7 @@ body>*:last-child{background:#141416}
 /* clips on dark: keep visible when another is focused */
 #clips.hasf .clip:not(.focus){filter:blur(2px)!important;opacity:.85!important}
 /* red nav CTA */
-.dhero nav .cta{background:#e2564a!important;color:#fff!important;border-color:#e2564a!important}
+.dhero nav .cta{background:transparent!important;color:#fff!important;border:1px solid #57534E!important}.dhero nav .cta:hover{border-color:#fff!important}
 #faq,#how{display:none!important}
 
 /* ===== LeNoir week calendar (opção 2) ===== */
@@ -534,7 +539,7 @@ body>*:last-child{background:#141416}
 #week .slot{display:flex;gap:9px;align-items:center;margin-top:9px;opacity:0;transform:scale(.85);transition:opacity .5s,transform .5s var(--ease)}
 #week.in .slot{opacity:1;transform:none}
 #week .slot .th{width:44px;aspect-ratio:9/16;border-radius:7px;background:#222 center/cover;flex:none}
-#week .slot small{font-size:11px;color:#a1a1a6;line-height:1.3}
+#week .slot small{font-size:12px;color:#a1a1a6;line-height:1.3}
 #week .slot small b{display:block;color:#f5f5f7;font-weight:600}
 #week .src{margin:56px auto 0;display:flex;align-items:center;justify-content:center;gap:22px;padding:0 24px}
 #week .src .lf{width:220px;aspect-ratio:16/9;border-radius:14px;background:#111 center/cover;box-shadow:0 30px 60px rgba(0,0,0,.6);flex:none}
@@ -560,7 +565,7 @@ body>*:last-child{background:#141416}
 #vs .col p{margin:14px 0 0;font-size:13px;color:#86868b}
 #volume{display:none!important}
 
-.dhero h1 .hr{color:#5e5e63}
+.dhero h1 .hr{color:#86868b}
 .dhero .dhstats{margin-top:46px!important;padding:0 0 70px!important;gap:clamp(28px,6vw,88px)!important}
 .dhero .dhstats b{color:#e2564a!important;font-size:clamp(2.6rem,5vw,4rem)!important;font-weight:800!important;letter-spacing:-.045em!important}
 .dhero .dhstats span{color:#f5f5f7!important;font-weight:600!important;font-size:14px!important}
@@ -612,7 +617,7 @@ body>*:last-child{background:#141416}
 #week .wkcta{text-align:center;margin-top:36px}
 #week .wkcta .b1{display:inline-block;background:#f5f5f7;color:#000;font-weight:600;font-size:17px;padding:15px 30px;border-radius:999px;text-decoration:none}
 @media(max-width:900px){#vs.vsin .cols{grid-template-columns:1fr}#vs.vsin .grid{grid-template-columns:repeat(10,1fr)}#vs.vsin .vsb{position:static!important;transform:none!important;margin:0 auto}}
-.steps3 span.on{background:#e2564a!important;color:#fff!important;border-color:#e2564a!important}
+.steps3 span.on{background:#cc3a2e!important;color:#fff!important;border-color:#cc3a2e!important}
 @media(max-width:700px){
 .dhero nav{padding:14px 18px!important}
 .dhero nav .links{display:none!important}
@@ -621,7 +626,7 @@ body>*:last-child{background:#141416}
 .dhero .dhph.mid{width:32vw!important}
 .dhero .dhstats{gap:14px!important;padding:0 10px 40px!important;margin-top:30px!important}
 .dhero .dhstats b{font-size:2rem!important}
-.dhero .dhstats span{font-size:11px!important;display:block}
+.dhero .dhstats span{font-size:12px!important;display:block}
 .dhero .btns{flex-wrap:wrap;justify-content:center;gap:14px}
 .dhero .btns a{white-space:nowrap}
 #week .cal{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;width:auto!important;padding:0 16px 8px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
@@ -631,7 +636,7 @@ body>*:last-child{background:#141416}
 #test{height:auto!important}
 #test .stick{position:static!important;height:auto!important;padding:9vh 0}
 }
-@media(max-width:700px){#test .phones{gap:8px!important;max-width:100%}#test .phone{width:27vw!important;min-width:0!important}#test .phone .meta{font-size:11px}#test .wrap{max-width:100vw;overflow:hidden}}
+@media(max-width:700px){#test .phones{gap:8px!important;max-width:100%}#test .phone{width:27vw!important;min-width:0!important}#test .phone .meta{font-size:12px}#test .wrap{max-width:100vw;overflow:hidden}}
 html,body{overflow-x:clip}
 .assure1{margin:24px 0 0;font-size:13px;color:#86868b;letter-spacing:.01em}.dhero .assure1{text-align:inherit}
 #sample .consent{font-size:12px;color:#78716C;line-height:1.45;margin:12px 0 0;text-align:center}#sample .consent a{color:inherit;text-decoration:underline}
@@ -650,7 +655,7 @@ footer a{color:inherit;text-decoration:underline}
 </nav>
 
 <div class="dhero">
-<nav><img src="media/logo-w-s.png" alt="LeNoir"><div class="links"><a href="#services">What we do</a><a href="#ba">Before / After</a><a href="#proof">Results</a><a href="#voices">Clients</a></div><a class="cta" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ2vEuzrbj2CLIMDn0cIohZMD_zhR89cdT_NKP2IFv8-wVnUUHQqA_9L4y0UJ3g1Mqr1TxNIElcx" target="_blank" rel="noopener">Book a call</a></nav>
+<nav><img src="media/logo-w-s.png" alt="LeNoir"><div class="links"><a href="#services">What we do</a><a href="#ba">Before / After</a><a href="#voices">Results</a></div><a class="cta" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ2vEuzrbj2CLIMDn0cIohZMD_zhR89cdT_NKP2IFv8-wVnUUHQqA_9L4y0UJ3g1Mqr1TxNIElcx" target="_blank" rel="noopener">Book a call</a></nav>
 <section class="hero">
 <div class="eyebrow">LeNoir content studio</div>
 <h1>Film once.<br><span class="hr">Show up every day.</span></h1>
@@ -788,7 +793,7 @@ footer a{color:inherit;text-decoration:underline}
    <p class="sub">Takes 1 minute. Free for qualified creators.</p>
    <label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required>
    <label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required>
-   <label for="f-ch">Link to your channel</label><input id="f-ch" name="channel" type="url" placeholder="YouTube, Instagram or TikTok" required>
+   <label for="f-ch">Link to your channel</label><input id="f-ch" name="channel" type="text" inputmode="url" autocapitalize="off" spellcheck="false" placeholder="e.g. youtube.com/@yourchannel" required>
    <label>What do you need?</label>
    <div class="ch"><label><input type="checkbox" name="need" value="Long-form edits"><span>Long-form edits</span></label><label><input type="checkbox" name="need" value="Shorts & clips"><span>Shorts & clips</span></label><label><input type="checkbox" name="need" value="Thumbnails"><span>Thumbnails</span></label><label><input type="checkbox" name="need" value="All of it"><span>All of it</span></label></div>
    <label for="f-vol">How many episodes or videos do you record per month?</label>
@@ -797,8 +802,8 @@ footer a{color:inherit;text-decoration:underline}
    <div class="ch"><label><input type="radio" name="invest" value="Yes" required><span>Yes</span></label><label><input type="radio" name="invest" value="No"><span>No</span></label></div>
    <label>If it's a fit, when would you want to start?</label>
    <div class="ch"><label><input type="radio" name="start" value="This week" required><span>This week</span></label><label><input type="radio" name="start" value="In the next few weeks"><span>In the next few weeks</span></label><label><input type="radio" name="start" value="Just exploring"><span>Just exploring</span></label></div>
-   <label for="f-raw">Link to a raw recording for your sample <span class="opt">(optional)</span></label><input id="f-raw" name="raw" type="url" placeholder="Drive, Dropbox or YouTube link">
-   <button class="btn red go" type="submit">Send request</button>
+   <label for="f-raw">Link to a raw recording for your sample <span class="opt">(optional)</span></label><input id="f-raw" name="raw" type="text" inputmode="url" autocapitalize="off" spellcheck="false" placeholder="Drive, Dropbox or YouTube link">
+   <button class="btn red go" type="submit">Get my free sample</button>
    <p class="consent">By sending this, you agree to our <a href="privacy.html" target="_blank" rel="noopener">Privacy Policy</a>. We only use your details to send your sample and talk about working together.</p>
    <div class="err" id="smerr" role="alert"></div>
   </form>
@@ -933,6 +938,21 @@ const open=e=>{e&&e.preventDefault();last=document.activeElement;m.hidden=false;
 const close=()=>{m.classList.remove('open');document.body.style.overflow='';setTimeout(()=>{m.hidden=true},350);last&&last.focus()};
 document.querySelectorAll('.js-sample').forEach(b=>b.addEventListener('click',open));
 m.querySelector('.x').addEventListener('click',close);m.addEventListener('click',e=>{if(e.target===m)close()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!m.hidden)close()});
+
+/* inline validation (LukeW: errors next to the field, checked as people go) */
+(()=>{const msgs={'f-name':'Please add your name.','f-email':'That email doesn\'t look right.','f-ch':'Paste a link to your channel.','f-vol':'Choose one.'};
+const looksUrl=v=>/^(https?:\/\/)?[\w-]+(\.[\w-]+)+\S*$/i.test(v.trim());
+const fix=el=>{const v=el.value.trim();if(v&&!/^https?:\/\//i.test(v))el.value='https://'+v};
+const chk=el=>{let ok=el.checkValidity();if(ok&&(el.id==='f-ch'||el.id==='f-raw')&&el.value.trim())ok=looksUrl(el.value);
+ let e=el.nextElementSibling&&el.nextElementSibling.classList.contains('fe')?el.nextElementSibling:null;
+ if(!ok){if(!e){e=document.createElement('small');e.className='fe';el.after(e)}e.textContent=msgs[el.id]||'Please check this.';el.classList.add('bad');el.classList.remove('ok-in');el.setAttribute('aria-invalid','true')}
+ else{e&&e.remove();el.classList.remove('bad');el.removeAttribute('aria-invalid');if(el.value)el.classList.add('ok-in')}return ok};
+['f-name','f-email','f-ch','f-vol','f-raw'].forEach(id=>{const el=document.getElementById(id);if(!el)return;
+ el.addEventListener('blur',()=>{if(el.value||el.required)chk(el)});el.addEventListener('input',()=>{if(el.classList.contains('bad'))chk(el)});el.addEventListener('change',()=>chk(el))});
+f.addEventListener('submit',e=>{const bad=['f-name','f-email','f-ch','f-vol','f-raw'].map(id=>document.getElementById(id)).filter(el=>el&&!chk(el));
+ if(bad.length){e.preventDefault();e.stopImmediatePropagation();bad[0].focus();err.textContent='Please fix the highlighted fields.';return}
+ fix(document.getElementById('f-ch'));fix(document.getElementById('f-raw'))},true);
+})();
 if(location.hash==='#sample')open();
 f.addEventListener('submit',async e=>{e.preventDefault();err.textContent='';
  if(!f.checkValidity()){err.textContent='Please fill in your name, email, channel and the questions above.';f.reportValidity();return}
@@ -942,7 +962,7 @@ f.addEventListener('submit',async e=>{e.preventDefault();err.textContent='';
  const btn=f.querySelector('.go');btn.disabled=true;btn.textContent='Sending…';
  try{ if(ENDPOINT){const r=await fetch(ENDPOINT,{method:'POST',body:fd,headers:{Accept:'application/json'}});if(!r.ok)throw 0}
   else{const body=[...fd.entries()].filter(([k])=>k!=='need'&&k[0]!=='_').map(([k,v])=>k+': '+v).join('\n');location.href='mailto:hugo@agencylenoir.com?subject='+encodeURIComponent(fd.get('_subject'))+'&body='+encodeURIComponent(body)}
- }catch(_){btn.disabled=false;btn.textContent='Send request';err.textContent='Something went wrong. Please try again or email hugo@agencylenoir.com.';return}
+ }catch(_){btn.disabled=false;btn.textContent='Get my free sample';err.textContent='Something went wrong. Please try again or email hugo@agencylenoir.com.';return}
  f.hidden=true;done.hidden=false;
  done.innerHTML= tier==='hot'?'<div class="ic">✓</div><h3>You qualify. Let\'s talk.</h3><p>Pick a 15-minute slot below. We\'ll have your sample ready for the call.</p><a class="btn red" href="'+CAL+'" target="_blank" rel="noopener">Book your call</a>'
  : tier==='warm'?'<div class="ic">✓</div><h3>Request received.</h3><p>We\'ll edit a sample from your channel and send it to your inbox within 24–48 hours.</p><button class="btn ghost" type="button" data-close>Back to the site</button>'
