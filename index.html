@@ -144,7 +144,7 @@ section{position:relative}
 /* TEST: 3 versions, winner */
 #test{height:190vh}
 #test .stick{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;justify-content:center}
-.phones{display:flex;gap:clamp(14px,3vw,40px);justify-content:center;margin-top:36px}
+.phones{display:flex;gap:clamp(14px,3vw,40px);justify-content:center;margin-top:28px}
 .phone{width:clamp(130px,19vw,230px);text-align:center;transition:transform .6s var(--ease),opacity .6s var(--ease),filter .6s var(--ease)}
 .phone .scr{position:relative;aspect-ratio:9/16;border-radius:26px;overflow:hidden;border:6px solid #1C1917;background:#000;box-shadow:0 26px 60px -30px rgba(0,0,0,.6)}
 .phone .scr img,.phone .scr video{width:100%;height:100%;object-fit:cover;display:block}
@@ -475,7 +475,164 @@ body{background:transparent}
 .barr{font-size:28px;color:var(--red);font-weight:700}
 @media(max-width:700px){.bap{gap:10px}.barr{font-size:18px}.ba3{gap:36px}.bp .bav{border-radius:14px}}
 </style>
-</head>
+<style>:root{--bg:#000;--bg2:#0b0b0c;--card:#161617;--ink:#f5f5f7;--muted:#86868b;--line:#2a2a2c;--red:#e2564a;--red2:#ff6a5c;--redsoft:#2a1614;color-scheme:dark}
+body{background:#000!important;color:#f5f5f7}
+h2{font-family:Inter,-apple-system,sans-serif!important;font-weight:700!important;letter-spacing:-.04em!important}
+.bgfx{display:none!important}
+#volume{background:#111113!important;color:#f5f5f7!important}
+footer{background:#141416!important;color:#86868b!important}
+body>*:last-child{background:#141416}
+#cta{background:#141416!important;color:#f5f5f7!important;border-top:1px solid var(--line)}
+#hero,#logo,#nav{display:none!important}
+.dhero{position:relative;z-index:3;background:#000;color:#f5f5f7;font-family:Inter,-apple-system,system-ui,sans-serif}
+.dhero *{box-sizing:border-box}
+.dhero h1,.dhero p{margin:0}
+.dhero a{text-decoration:none;color:inherit}
+.dhero{min-height:100vh;display:flex;flex-direction:column}
+.dhero nav{display:flex;align-items:center;justify-content:space-between;padding:18px 48px;font-size:13px;color:#a1a1a6}
+.dhero nav img{height:22px}
+.dhero nav .links{display:flex;gap:30px}
+.dhero nav .cta{color:#fff;background:#1d1d1f;border:1px solid #333;padding:8px 16px;border-radius:980px}
+.dhero .hero{flex:1;display:flex;flex-direction:column;align-items:center;text-align:center;padding:28px 24px 0}
+.dhero .eyebrow{font-size:17px;font-weight:600;color:#e2564a;letter-spacing:.01em}
+.dhero h1{font-size:clamp(44px,6.6vw,96px);font-weight:700;letter-spacing:-.045em;line-height:1.02;margin-top:10px}
+.dhero h1 .dim{color:#6e6e73}
+.dhero .sub{max-width:620px;font-size:21px;line-height:1.45;color:#a1a1a6;margin-top:22px;font-weight:500}
+.dhero .btns{display:flex;gap:14px;margin-top:30px}
+.dhero .b1{background:#f5f5f7;color:#000;padding:14px 26px;border-radius:980px;font-weight:600;font-size:16px}
+.dhero .b2{color:#2997ff;padding:14px 10px;font-size:16px;font-weight:500}
+.dhero .dhreel{transform:none;background:none;position:relative;display:flex;gap:22px;align-items:center;justify-content:center;margin-top:28px}
+.dhero .dhph{width:132px;border-radius:30px;overflow:hidden;background:#111;border:6px solid #1c1c1e;box-shadow:0 40px 80px rgba(0,0,0,.6)}
+.dhero .dhph video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover}
+.dhero .dhph.mid{width:156px}
+.dhero .dhph.s{opacity:.85}
+.dhero .dhfade{display:none}
+.dhero .dhstats{display:flex;gap:64px;justify-content:center;padding:22px 0 30px;position:relative;z-index:2}
+.dhero .dhstats div{text-align:center}
+.dhero .dhstats b{display:block;font-size:30px;font-weight:700;letter-spacing:-.03em}
+.dhero .dhstats span{font-size:13px;color:#86868b}.dhero nav{position:static!important;inset:auto!important;transform:none!important;padding:18px 48px!important;background:none!important;backdrop-filter:none!important;width:auto!important}
+
+#growth .case{--ink:#1C1917;--muted:#78716C;--card:#fff;--line:#DDD6CC;color:#1C1917}
+#growth .case .who,#growth .case .un,#growth .case .st b,#growth .case .st span,#growth .case .h,#growth .case .big,#growth .case .n{color:#1C1917}
+#growth .case .st span,#growth .case .n{color:#57534E}
+/* clips on dark: keep visible when another is focused */
+#clips.hasf .clip:not(.focus){filter:blur(2px)!important;opacity:.85!important}
+/* red nav CTA */
+.dhero nav .cta{background:#e2564a!important;color:#fff!important;border-color:#e2564a!important}
+#faq,#how{display:none!important}
+
+/* ===== LeNoir week calendar (opção 2) ===== */
+#week{padding:12vh 0 10vh;background:#000;color:#f5f5f7}
+#week .wk-h{text-align:center;padding:0 24px}
+#week .wk-h h2{font-size:clamp(2.4rem,5vw,4.4rem);font-weight:700;letter-spacing:-.04em;line-height:1.02;margin-top:10px}
+#week .wk-h h2 .r{color:var(--red)}
+#week .cal{margin:52px auto 0;display:grid;grid-template-columns:repeat(7,1fr);gap:12px;width:min(1180px,92vw)}
+#week .day{background:#111113;border:1px solid #2a2a2c;border-radius:16px;padding:12px}
+#week .day h4{font-size:13px;color:#86868b;font-weight:600;margin:0 0 10px;display:flex;justify-content:space-between}
+#week .day h4 span{color:var(--red)}
+#week .slot{display:flex;gap:9px;align-items:center;margin-top:9px;opacity:0;transform:scale(.85);transition:opacity .5s,transform .5s var(--ease)}
+#week.in .slot{opacity:1;transform:none}
+#week .slot .th{width:44px;aspect-ratio:9/16;border-radius:7px;background:#222 center/cover;flex:none}
+#week .slot small{font-size:11px;color:#a1a1a6;line-height:1.3}
+#week .slot small b{display:block;color:#f5f5f7;font-weight:600}
+#week .src{margin:56px auto 0;display:flex;align-items:center;justify-content:center;gap:22px;padding:0 24px}
+#week .src .lf{width:220px;aspect-ratio:16/9;border-radius:14px;background:#111 center/cover;box-shadow:0 30px 60px rgba(0,0,0,.6);flex:none}
+#week .src .arrow{font-size:34px;color:var(--red);font-weight:700}
+#week .src p{font-size:clamp(1.6rem,3.2vw,2.8rem);font-weight:700;letter-spacing:-.03em;line-height:1.05;color:var(--red);margin:0;max-width:520px}
+#week .src p span{display:block;color:#86868b;font-size:15px;font-weight:500;letter-spacing:0;margin-top:10px}
+@media(max-width:900px){#week .cal{grid-template-columns:repeat(2,1fr)}#week .src{flex-direction:column;text-align:center}}
+/* ===== Them vs Us (opção 5) ===== */
+#vs{padding:12vh 0;background:#000}
+#vs .wk-h{text-align:center;padding:0 24px}
+#vs .wk-h h2{font-size:clamp(2.4rem,5vw,4.4rem);font-weight:700;letter-spacing:-.04em;line-height:1.02;margin-top:10px}
+#vs .wk-h h2 .r{color:var(--red)}
+#vs .cols{margin:48px auto 0;display:grid;grid-template-columns:1fr 1fr;gap:28px;width:min(1180px,92vw)}
+#vs .col{background:#0d0d0e;border:1px solid #2a2a2c;border-radius:20px;padding:22px}
+#vs .col.us{border-color:#e2564a55;background:linear-gradient(180deg,#1a0f0e,#0d0d0e)}
+#vs .col h4{display:flex;justify-content:space-between;align-items:baseline;font-size:15px;color:#a1a1a6;font-weight:600;margin:0}
+#vs .col h4 b{font-size:42px;color:#fff;letter-spacing:-.03em}
+#vs .col.us h4 b{color:var(--red)}
+#vs .grid{display:grid;grid-template-columns:repeat(10,1fr);gap:6px;margin-top:18px}
+#vs .grid i{aspect-ratio:9/16;border-radius:5px;background:#1c1c1e center/cover;opacity:0;transition:opacity .4s}
+#vs.in .grid i{opacity:1}
+#vs .grid i.e{opacity:.3!important}
+#vs .col p{margin:14px 0 0;font-size:13px;color:#86868b}
+#volume{display:none!important}
+
+.dhero h1 .hr{color:#5e5e63}
+.dhero .dhstats{margin-top:46px!important;padding:0 0 70px!important;gap:clamp(28px,6vw,88px)!important}
+.dhero .dhstats b{color:#e2564a!important;font-size:clamp(2.6rem,5vw,4rem)!important;font-weight:800!important;letter-spacing:-.045em!important}
+.dhero .dhstats span{color:#f5f5f7!important;font-weight:600!important;font-size:14px!important}
+.dhero .hero{padding-top:70px!important}
+#week .more{margin-top:10px;display:flex;align-items:center;justify-content:center;gap:6px;height:30px;border-radius:8px;background:rgba(226,86,74,.12);border:1px dashed rgba(226,86,74,.6);color:#e2564a;font-weight:700;font-size:13px}
+#vs .cols{position:relative}
+#vs .vsb{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:74px;height:74px;border-radius:50%;background:#e2564a;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:24px;letter-spacing:-.02em;box-shadow:0 0 0 10px #000,0 20px 50px rgba(226,86,74,.45);z-index:3}
+#vs .col h4{font-size:24px!important;color:#f5f5f7!important;align-items:center!important}
+#vs .col h4 b{font-size:56px!important}
+#vs .col h4 img{height:46px;display:block}
+#proof{margin-top:64px}
+#proof .pstats{display:flex;justify-content:center;gap:clamp(28px,6vw,88px);padding:0 0 44px}
+#proof .pstats div{text-align:center}
+#proof .pstats b{display:block;color:#e2564a;font-size:clamp(2.4rem,4.4vw,3.6rem);font-weight:800;letter-spacing:-.045em;line-height:1.05}
+#proof .pstats span{color:#f5f5f7;font-weight:600;font-size:14px}
+#proof .cases.c4{grid-template-columns:repeat(4,1fr);gap:14px;margin-top:0}
+@media(max-width:1100px){#proof .cases.c4{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){#proof .cases.c4{grid-template-columns:1fr}}
+#proof .case{--ink:#1C1917;--muted:#78716C;--card:#fff;--line:#DDD6CC;color:#1C1917;zoom:.62}
+#proof .case .who,#proof .case .un,#proof .case .st b,#proof .case .h,#proof .case .big{color:#1C1917}
+#proof .case .st span,#proof .case .n{color:#57534E}
+#proof .cnote{text-align:center;margin-top:14px}
+.dhero{min-height:0!important;padding-bottom:40px!important}
+#ba{padding-top:7vh!important}
+#proof .case{display:flex;flex-direction:column}
+#proof .pair{flex:1;align-items:stretch}
+#proof .pf{display:flex;flex-direction:column;justify-content:center}
+#proof .ig{padding:34px 12px 16px;text-align:center}
+#proof .ig .top{flex-direction:column;gap:8px}
+#proof .ig .un{justify-content:center;font-size:13px}
+#proof .ig .st b{font-size:24px}
+#proof .ig .st span{display:block;margin:0}
+#proof .ig .btns{margin-top:12px}
+#ba .eyebrow,#ba .sh{text-align:center!important;margin-left:auto!important;margin-right:auto!important}
+#proof{margin-top:40px}
+.dhero .dhreel{margin-top:44px!important}.dhero .dhph{width:150px!important}.dhero .dhph.mid{width:178px!important}
+
+#vs.vsin{padding:0;background:none}
+#vs.vsin .cols{margin:28px auto 0;gap:20px}
+#vs.vsin .col{padding:16px 18px;border-radius:16px}
+#vs.vsin .col h4{font-size:17px!important}
+#vs.vsin .col h4 b{font-size:38px!important}
+#vs.vsin .col h4 img{height:32px}
+#vs.vsin .grid{grid-template-columns:repeat(20,1fr);gap:4px;margin-top:12px}
+#vs.vsin .grid i{border-radius:3px}
+#vs.vsin .col p{margin-top:10px;font-size:12px}
+#vs.vsin .vsb{width:58px!important;height:58px!important;font-size:18px!important}
+#week .src{margin-top:40px!important}
+#week .wkcta{text-align:center;margin-top:36px}
+#week .wkcta .b1{display:inline-block;background:#f5f5f7;color:#000;font-weight:600;font-size:17px;padding:15px 30px;border-radius:999px;text-decoration:none}
+@media(max-width:900px){#vs.vsin .cols{grid-template-columns:1fr}#vs.vsin .grid{grid-template-columns:repeat(10,1fr)}#vs.vsin .vsb{position:static!important;transform:none!important;margin:0 auto}}
+.steps3 span.on{background:#e2564a!important;color:#fff!important;border-color:#e2564a!important}
+@media(max-width:700px){
+.dhero nav{padding:14px 18px!important}
+.dhero nav .links{display:none!important}
+.dhero .dhreel{gap:10px!important;margin-top:32px!important;padding:0 12px}
+.dhero .dhph{width:28vw!important;border-width:4px!important;border-radius:20px!important}
+.dhero .dhph.mid{width:32vw!important}
+.dhero .dhstats{gap:14px!important;padding:0 10px 40px!important;margin-top:30px!important}
+.dhero .dhstats b{font-size:2rem!important}
+.dhero .dhstats span{font-size:11px!important;display:block}
+.dhero .btns{flex-wrap:wrap;justify-content:center;gap:14px}
+.dhero .btns a{white-space:nowrap}
+#week .cal{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;width:auto!important;padding:0 16px 8px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+#week .cal::-webkit-scrollbar{display:none}
+#week .day{flex:0 0 46vw;scroll-snap-align:start}
+#week .cal::after{content:"";flex:0 0 6px}
+#test{height:auto!important}
+#test .stick{position:static!important;height:auto!important;padding:9vh 0}
+}
+@media(max-width:700px){#test .phones{gap:8px!important;max-width:100%}#test .phone{width:27vw!important;min-width:0!important}#test .phone .meta{font-size:11px}#test .wrap{max-width:100vw;overflow:hidden}}
+html,body{overflow-x:clip}
+</style></head>
 <body>
 <div class="bgfx" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div><canvas id="bgdots"></canvas></div>
 
@@ -485,6 +642,16 @@ body{background:transparent}
   <a class="btn red js-sample" href="#sample">Request a free sample</a>
 </nav>
 
+<div class="dhero">
+<nav><img src="media/logo-w-s.png" alt="LeNoir"><div class="links"><a href="#services">What we do</a><a href="#ba">Before / After</a><a href="#proof">Results</a><a href="#voices">Clients</a></div><a class="cta" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ2vEuzrbj2CLIMDn0cIohZMD_zhR89cdT_NKP2IFv8-wVnUUHQqA_9L4y0UJ3g1Mqr1TxNIElcx" target="_blank" rel="noopener">Book a call</a></nav>
+<section class="hero">
+<div class="eyebrow">LeNoir content studio</div>
+<h1>Film once.<br><span class="hr">Show up every day.</span></h1>
+<p class="sub">We edit your long-form videos, cut them into Shorts, Reels and TikToks, and design the thumbnails. You just film.</p>
+<div class="btns"><a class="b1 js-sample" href="#sample">Request a free sample</a><a class="b2" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ2vEuzrbj2CLIMDn0cIohZMD_zhR89cdT_NKP2IFv8-wVnUUHQqA_9L4y0UJ3g1Mqr1TxNIElcx" target="_blank" rel="noopener">Book a call ›</a></div>
+<div class="dhreel"><div class="dhph s"><video src="media/hero/c12.mp4" poster="media/hero/c12.jpg" autoplay muted loop playsinline preload="metadata"></video></div><div class="dhph mid"><video src="media/hero/ck.mp4" poster="media/hero/ck.jpg" autoplay muted loop playsinline preload="metadata"></video></div><div class="dhph s"><video src="media/hero/v1.mp4" poster="media/hero/v1.jpg" autoplay muted loop playsinline preload="metadata"></video></div></div><div class="dhstats"><div><b>250M+</b><span>views on videos we edited</span></div><div><b>2,000+</b><span>videos edited</span></div><div><b>50+</b><span>happy clients</span></div></div>
+
+</section></div>
 <!-- 1. HERO -->
 <section id="hero">
   <div class="stick">
@@ -505,14 +672,18 @@ body{background:transparent}
 </section>
 
 
+<section id="ba"><div class="wrap">
+  <div class="sh rv" style="text-align:center"><p class="eyebrow">Before / After</p><h2>Same footage.<br>Different result.</h2><p style="margin-inline:auto">Real samples from one show. On the left, the raw footage. On the right, what we deliver.</p></div>
+  <div class="ba3"><div class="bap v rv" data-bap><div class="bp r"><div class="bav"><video src="media/ba3/sv-raw.mp4" poster="media/ba3/sv-raw.jpg" muted loop playsinline preload="none" data-lazy></video><span class="tag tr">RAW</span></div></div><div class="barr" aria-hidden="true">→</div><div class="bp e"><div class="bav"><video src="media/ba3/s1-edit.mp4" poster="media/ba3/s1-edit.jpg" muted loop playsinline preload="none" data-lazy></video><span class="tag te"><img src="media/logo-t.png" alt="LeNoir"> Edit</span></div></div><p class="bal">Short-form · same 14 seconds</p></div><div class="bap h rv" data-bap><div class="bp r"><div class="bav"><video src="media/ba3/l-raw.mp4" poster="media/ba3/l-raw.jpg" muted loop playsinline preload="none" data-lazy></video><span class="tag tr">RAW</span></div></div><div class="barr" aria-hidden="true">→</div><div class="bp e"><div class="bav"><video src="media/ba3/l-edit.mp4" poster="media/ba3/l-edit.jpg" muted loop playsinline preload="none" data-lazy></video><span class="tag te"><img src="media/logo-t.png" alt="LeNoir"> Edit</span></div></div><p class="bal">Long-form · same 12 seconds</p></div></div>
+</div></section>
 <!-- 3. SERVICES -->
 <section id="services"><div class="wrap">
-  <div class="sh rv"><p class="eyebrow">What we do</p><h2>One recording.<br>Everything you need to grow.</h2><p>A monthly, done-for-you service. You send the raw files, we send back content that's ready to post.</p></div>
+  <div class="sh rv"><p class="eyebrow">What we do</p><h2><span style="color:var(--red)">One recording.</span><br>Everything you need to <span style="color:var(--red)">grow.</span></h2><p>A monthly, done-for-you service. You send the raw files, we send back content that's ready to post.</p></div>
   <div class="stack">
     <article class="scard">
       <div><span class="num">01</span><h3>Long-form edits</h3><p>Your entire video, tightened and polished so people stay to the end.</p>
         <ul><li>Pacing that cuts the dead air</li><li>Captions, graphics and chapters</li><li>Multi-camera switching</li></ul></div>
-      <div class="svis drift"><video src="media/l9.mp4" poster="media/l9.jpg" muted loop playsinline preload="none" data-lazy></video></div>
+      <div class="svis drift"><video id="lfAlt" src="media/ba3/l-edit.mp4" poster="media/ba3/l-edit.jpg" muted playsinline preload="none" data-lazy></video></div>
     </article>
     <article class="scard">
       <div><span class="num">02</span><h3>Short-form clips</h3><p>The best moments of every video, built to stop the scroll.</p>
@@ -528,16 +699,19 @@ body{background:transparent}
 </div></section>
 
 <!-- 4. BEFORE / AFTER -->
-<section id="ba"><div class="wrap">
-  <div class="sh rv" style="text-align:center"><p class="eyebrow">Before / After</p><h2>Same footage.<br>Different result.</h2><p style="margin-inline:auto">Real samples from one show. On the left, the raw footage. On the right, what we deliver.</p></div>
-  <div class="ba3"><div class="bap v rv" data-bap><div class="bp r"><div class="bav"><video src="media/ba3/sv-raw.mp4" poster="media/ba3/sv-raw.jpg" muted loop playsinline preload="none" data-lazy></video><span class="tag tr">RAW</span></div></div><div class="barr" aria-hidden="true">→</div><div class="bp e"><div class="bav"><video src="media/ba3/s1-edit.mp4" poster="media/ba3/s1-edit.jpg" muted loop playsinline preload="none" data-lazy></video><span class="tag te"><img src="media/logo-t.png" alt="LeNoir"> Edit</span></div></div><p class="bal">Short-form · same 14 seconds</p></div><div class="bap h rv" data-bap><div class="bp r"><div class="bav"><video src="media/ba3/l-raw.mp4" poster="media/ba3/l-raw.jpg" muted loop playsinline preload="none" data-lazy></video><span class="tag tr">RAW</span></div></div><div class="barr" aria-hidden="true">→</div><div class="bp e"><div class="bav"><video src="media/ba3/l-edit.mp4" poster="media/ba3/l-edit.jpg" muted loop playsinline preload="none" data-lazy></video><span class="tag te"><img src="media/logo-t.png" alt="LeNoir"> Edit</span></div></div><p class="bal">Long-form · same 12 seconds</p></div></div>
-</div></section>
+
 <!-- 5. VOLUME -->
+<!-- WEEK -->
+<section id="week"><div class="wk-h"><p class="eyebrow">Far more output. Same time invested.</p><h2>You record once.<br><span class="r">We fill your week.</span></h2></div>
+<div class="cal"><div class="day"><h4>Mon<span>5+ posts</span></h4><div class="slot" style="transition-delay:0.00s"><div class="th" style="background-image:url(media/fr/f1.jpg)"></div><small><b>9:00</b>YouTube Shorts</small></div><div class="slot" style="transition-delay:0.06s"><div class="th" style="background-image:url(media/fr/f7.jpg)"></div><small><b>13:00</b>Instagram Reels</small></div><div class="slot" style="transition-delay:0.12s"><div class="th" style="background-image:url(media/fr/f4.jpg)"></div><small><b>19:00</b>TikTok</small></div><div class="more">+</div></div><div class="day"><h4>Tue<span>5+ posts</span></h4><div class="slot" style="transition-delay:0.18s"><div class="th" style="background-image:url(media/fr/f13.jpg)"></div><small><b>9:00</b>YouTube Shorts</small></div><div class="slot" style="transition-delay:0.24s"><div class="th" style="background-image:url(media/fr/f10.jpg)"></div><small><b>13:00</b>Instagram Reels</small></div><div class="slot" style="transition-delay:0.30s"><div class="th" style="background-image:url(media/fr/f16.jpg)"></div><small><b>19:00</b>TikTok</small></div><div class="more">+</div></div><div class="day"><h4>Wed<span>5+ posts</span></h4><div class="slot" style="transition-delay:0.36s"><div class="th" style="background-image:url(media/fr/f22.jpg)"></div><small><b>9:00</b>YouTube Shorts</small></div><div class="slot" style="transition-delay:0.42s"><div class="th" style="background-image:url(media/fr/f19.jpg)"></div><small><b>13:00</b>Instagram Reels</small></div><div class="slot" style="transition-delay:0.48s"><div class="th" style="background-image:url(media/fr/f25.jpg)"></div><small><b>19:00</b>TikTok</small></div><div class="more">+</div></div><div class="day"><h4>Thu<span>5+ posts</span></h4><div class="slot" style="transition-delay:0.54s"><div class="th" style="background-image:url(media/fr/f28.jpg)"></div><small><b>9:00</b>YouTube Shorts</small></div><div class="slot" style="transition-delay:0.60s"><div class="th" style="background-image:url(media/fr/f2.jpg)"></div><small><b>13:00</b>Instagram Reels</small></div><div class="slot" style="transition-delay:0.66s"><div class="th" style="background-image:url(media/fr/f8.jpg)"></div><small><b>19:00</b>TikTok</small></div><div class="more">+</div></div><div class="day"><h4>Fri<span>5+ posts</span></h4><div class="slot" style="transition-delay:0.72s"><div class="th" style="background-image:url(media/fr/f5.jpg)"></div><small><b>9:00</b>YouTube Shorts</small></div><div class="slot" style="transition-delay:0.78s"><div class="th" style="background-image:url(media/fr/f14.jpg)"></div><small><b>13:00</b>Instagram Reels</small></div><div class="slot" style="transition-delay:0.84s"><div class="th" style="background-image:url(media/fr/f11.jpg)"></div><small><b>19:00</b>TikTok</small></div><div class="more">+</div></div><div class="day"><h4>Sat<span>5+ posts</span></h4><div class="slot" style="transition-delay:0.90s"><div class="th" style="background-image:url(media/fr/f17.jpg)"></div><small><b>9:00</b>YouTube Shorts</small></div><div class="slot" style="transition-delay:0.96s"><div class="th" style="background-image:url(media/fr/f23.jpg)"></div><small><b>13:00</b>Instagram Reels</small></div><div class="slot" style="transition-delay:1.02s"><div class="th" style="background-image:url(media/fr/f20.jpg)"></div><small><b>19:00</b>TikTok</small></div><div class="more">+</div></div><div class="day"><h4>Sun<span>5+ posts</span></h4><div class="slot" style="transition-delay:1.08s"><div class="th" style="background-image:url(media/fr/f26.jpg)"></div><small><b>9:00</b>YouTube Shorts</small></div><div class="slot" style="transition-delay:1.14s"><div class="th" style="background-image:url(media/fr/f29.jpg)"></div><small><b>13:00</b>Instagram Reels</small></div><div class="slot" style="transition-delay:1.20s"><div class="th" style="background-image:url(media/fr/f3.jpg)"></div><small><b>19:00</b>TikTok</small></div><div class="more">+</div></div></div>
+<div id="vs" class="vsin"><div class="cols"><div class="col"><h4>A typical editor <b>5–10</b></h4><div class="grid"><i style="background-image:url(media/fr/f6.jpg);transition-delay:0.00s"></i><i style="background-image:url(media/fr/f29.jpg);transition-delay:0.08s"></i><i style="background-image:url(media/fr/f24.jpg);transition-delay:0.16s"></i><i style="background-image:url(media/fr/f21.jpg);transition-delay:0.24s"></i><i style="background-image:url(media/fr/f1.jpg);transition-delay:0.32s"></i><i style="background-image:url(media/fr/f31.jpg);transition-delay:0.40s"></i><i style="background-image:url(media/fr/f10.jpg);transition-delay:0.48s"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i></div><p>A handful of clips. Posted once. Hope it lands.</p></div><div class="vsb">VS</div><div class="col us"><h4><img src="media/logo-w-s.png" alt="LeNoir"><b>40+</b></h4><div class="grid"><i style="background-image:url(media/fr/f10.jpg);transition-delay:0.00s"></i><i style="background-image:url(media/fr/f21.jpg);transition-delay:0.03s"></i><i style="background-image:url(media/fr/f2.jpg);transition-delay:0.06s"></i><i style="background-image:url(media/fr/f9.jpg);transition-delay:0.09s"></i><i style="background-image:url(media/fr/f6.jpg);transition-delay:0.12s"></i><i style="background-image:url(media/fr/f16.jpg);transition-delay:0.15s"></i><i style="background-image:url(media/fr/f41.jpg);transition-delay:0.18s"></i><i style="background-image:url(media/fr/f28.jpg);transition-delay:0.21s"></i><i style="background-image:url(media/fr/f11.jpg);transition-delay:0.24s"></i><i style="background-image:url(media/fr/f19.jpg);transition-delay:0.27s"></i><i style="background-image:url(media/fr/f29.jpg);transition-delay:0.30s"></i><i style="background-image:url(media/fr/f4.jpg);transition-delay:0.33s"></i><i style="background-image:url(media/fr/f20.jpg);transition-delay:0.36s"></i><i style="background-image:url(media/fr/f12.jpg);transition-delay:0.39s"></i><i style="background-image:url(media/fr/f14.jpg);transition-delay:0.42s"></i><i style="background-image:url(media/fr/f26.jpg);transition-delay:0.45s"></i><i style="background-image:url(media/fr/f30.jpg);transition-delay:0.48s"></i><i style="background-image:url(media/fr/f23.jpg);transition-delay:0.51s"></i><i style="background-image:url(media/fr/f17.jpg);transition-delay:0.54s"></i><i style="background-image:url(media/fr/f36.jpg);transition-delay:0.57s"></i><i style="background-image:url(media/fr/f5.jpg);transition-delay:0.60s"></i><i style="background-image:url(media/fr/f39.jpg);transition-delay:0.63s"></i><i style="background-image:url(media/fr/f25.jpg);transition-delay:0.66s"></i><i style="background-image:url(media/fr/f31.jpg);transition-delay:0.69s"></i><i style="background-image:url(media/fr/f35.jpg);transition-delay:0.72s"></i><i style="background-image:url(media/fr/f18.jpg);transition-delay:0.75s"></i><i style="background-image:url(media/fr/f45.jpg);transition-delay:0.78s"></i><i style="background-image:url(media/fr/f33.jpg);transition-delay:0.81s"></i><i style="background-image:url(media/fr/f24.jpg);transition-delay:0.84s"></i><i style="background-image:url(media/fr/f8.jpg);transition-delay:0.87s"></i><i style="background-image:url(media/fr/f32.jpg);transition-delay:0.90s"></i><i style="background-image:url(media/fr/f42.jpg);transition-delay:0.93s"></i><i style="background-image:url(media/fr/f15.jpg);transition-delay:0.96s"></i><i style="background-image:url(media/fr/f44.jpg);transition-delay:0.99s"></i><i style="background-image:url(media/fr/f37.jpg);transition-delay:1.02s"></i><i style="background-image:url(media/fr/f1.jpg);transition-delay:1.05s"></i><i style="background-image:url(media/fr/f13.jpg);transition-delay:1.08s"></i><i style="background-image:url(media/fr/f27.jpg);transition-delay:1.11s"></i><i style="background-image:url(media/fr/f38.jpg);transition-delay:1.14s"></i><i style="background-image:url(media/fr/f40.jpg);transition-delay:1.17s"></i></div><p>Every strong moment, cut several ways. We test and double down on what wins.</p></div></div>
+</div><div class="src"><div class="lf" style="background-image:url(media/ba3/l-edit.jpg)"></div><div class="arrow">→</div><p>All from one 1-hour recording.<span>35 posts across 3 platforms. Plus the full long-form edit and the thumbnail.</span></p></div>
+<div class="wkcta"><a class="b1 js-sample" href="#sample">Request a free sample</a></div></section>
 <section id="volume">
   <div class="stick">
     <div class="vfx" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div><canvas id="voldots"></canvas></div>
     <div class="copy"><p class="eyebrow" style="color:var(--red2)">Far more output. Same time invested.</p><h2>1 recording. A week of content.</h2><p>The full edit plus multiple Shorts from every recording, to post several times a day.</p></div>
-    <div class="episode" id="episode"><span>VIDEO 112</span><div class="bar"></div><span>1:02:44</span></div>
+    <div class="episode" id="episode"><span>00:00</span><div class="bar"></div><span>1:02:44</span></div>
     <div id="clips"></div>
     <div class="counter" id="volCounter">
       <div><b data-v="1">0</b><span>long-form edit</span></div>
@@ -560,12 +734,10 @@ body{background:transparent}
   </div></div>
 </section>
 
+<!-- VS -->
+
 <!-- 7. GROWTH -->
-<section id="growth"><div class="wrap">
-  <div class="sh rv"><p class="eyebrow">Results</p><h2>What happens when<br>it's <span style="color:var(--red)">done right.</span></h2></div>
-  <div class="cases"><div class="case igc rv"><div class="hd"><div class="who">Cymatics <span class="plat">Instagram</span></div><div class="gr">≈ 3×</div></div><div class="pair"><div class="pf bf"><span class="tag">Before</span><div class="ig"><div class="top"><div class="av"><i>C</i><img loading="lazy" decoding="async" src="media/av/cymatics.jpg" alt="" onerror="this.remove()"></div><div><div class="un">cymaticsfm</div><div class="st"><b>98K</b><span>followers</span></div></div></div><div class="btns"><span class="fo">Follow</span><span class="ms">Message</span></div></div></div><span class="arr">→</span><div class="pf af"><span class="tag">Today</span><div class="ig"><div class="top"><div class="av"><i>C</i><img loading="lazy" decoding="async" src="media/av/cymatics.jpg" alt="" onerror="this.remove()"></div><div><div class="un">cymaticsfm</div><div class="st"><b>302K</b><span>followers</span></div></div></div><div class="btns"><span class="fo">Follow</span><span class="ms">Message</span></div></div></div></div></div><div class="case ytc rv"><div class="hd"><div class="who">Nick Mira <span class="plat">YouTube</span></div><div class="gr">≈ 4.5×</div></div><div class="pair"><div class="pf bf"><span class="tag">Before</span><div class="yt"><div class="bn"></div><div class="row"><div class="av"><i>N</i><img loading="lazy" decoding="async" src="media/av/nickmira.jpg" alt="" onerror="this.remove()"></div></div><div class="tx"><div class="h">Nick Mira</div></div><div class="big">83K</div><div class="tx" style="padding-top:0"><div class="n">subscribers</div></div><div class="sb">Subscribe</div></div></div><span class="arr">→</span><div class="pf af"><span class="tag">Today</span><div class="yt"><div class="bn"></div><div class="row"><div class="av"><i>N</i><img loading="lazy" decoding="async" src="media/av/nickmira.jpg" alt="" onerror="this.remove()"></div></div><div class="tx"><div class="h">Nick Mira</div></div><div class="big">372K</div><div class="tx" style="padding-top:0"><div class="n">subscribers</div></div><div class="sb">Subscribe</div></div></div></div></div><div class="case ytc rv"><div class="hd"><div class="who">Ocean <span class="plat">YouTube</span></div><div class="gr">≈ 3.4×</div></div><div class="pair"><div class="pf bf"><span class="tag">Before</span><div class="yt"><div class="bn" style="background:url(media/av/ocean-banner.jpg) center/cover"></div><div class="row"><div class="av"><i>O</i><img loading="lazy" decoding="async" src="media/av/ocean.jpg" alt="" onerror="this.remove()"></div></div><div class="tx"><div class="h">Ocean</div></div><div class="big">154K</div><div class="tx" style="padding-top:0"><div class="n">subscribers</div></div><div class="sb">Subscribe</div></div></div><span class="arr">→</span><div class="pf af"><span class="tag">Today</span><div class="yt"><div class="bn" style="background:url(media/av/ocean-banner.jpg) center/cover"></div><div class="row"><div class="av"><i>O</i><img loading="lazy" decoding="async" src="media/av/ocean.jpg" alt="" onerror="this.remove()"></div></div><div class="tx"><div class="h">Ocean</div></div><div class="big">518K</div><div class="tx" style="padding-top:0"><div class="n">subscribers</div></div><div class="sb">Subscribe</div></div></div></div></div><div class="case ytc rv"><div class="hd"><div class="who">Kyle Beats <span class="plat">YouTube</span></div><div class="gr">≈ 3.5×</div></div><div class="pair"><div class="pf bf"><span class="tag">Before</span><div class="yt"><div class="bn" style="background:url(media/av/kyle-banner.jpg) center/cover"></div><div class="row"><div class="av"><i>K</i><img loading="lazy" decoding="async" src="media/av/kylebeats.jpg" alt="" onerror="this.remove()"></div></div><div class="tx"><div class="h">Kyle Beats</div></div><div class="big">312K</div><div class="tx" style="padding-top:0"><div class="n">subscribers</div></div><div class="sb">Subscribe</div></div></div><span class="arr">→</span><div class="pf af"><span class="tag">Today</span><div class="yt"><div class="bn" style="background:url(media/av/kyle-banner.jpg) center/cover"></div><div class="row"><div class="av"><i>K</i><img loading="lazy" decoding="async" src="media/av/kylebeats.jpg" alt="" onerror="this.remove()"></div></div><div class="tx"><div class="h">Kyle Beats</div></div><div class="big">1.09M</div><div class="tx" style="padding-top:0"><div class="n">subscribers</div></div><div class="sb">Subscribe</div></div></div></div></div></div>
-  <p class="cnote">Before = when we started working together. Today's numbers are public.</p>
-</div></section>
+
 
 
 <!-- 9. TESTIMONIALS -->
@@ -574,40 +746,24 @@ body{background:transparent}
   <div class="bigq rv" id="bigq">
     <div class="q on"><blockquote><span>“</span>Wish you reached out sooner… game changer 🚀<span>”</span></blockquote><cite><span class="cav"><i>S</i><img loading="lazy" decoding="async" src="media/av/cymatics.jpg" alt="" onerror="this.remove()"><em class="vf" aria-label="verified"></em></span><b>Steven</b> · CEO, Cymatics · 1M+ followers · <span class="wwe">1,000+ videos together</span></cite></div>
     <div class="q"><blockquote><span>“</span>Awesome editors.<span>”</span></blockquote><cite><span class="cav"><i>O</i><img loading="lazy" decoding="async" src="media/av/ocean.jpg" alt="" onerror="this.remove()"><em class="vf" aria-label="verified"></em></span><b>Ocean</b> · 518K subscribers · 200+ videos together</cite></div>
-        <div class="q"><blockquote><span>“</span>Y'all are goated, let's keep it going 🐐🐐🐐<span>”</span></blockquote><cite><span class="cav"><i>N</i><img loading="lazy" decoding="async" src="media/av/nickmira.jpg" alt="" onerror="this.remove()"><em class="vf" aria-label="verified"></em></span><b>Nick Mira</b> · 372K subscribers</cite></div>
-    <div class="q"><blockquote><span>“</span>The video quality instantly elevated my brand.<span>”</span></blockquote><cite><span class="cav"><i>K</i><img loading="lazy" decoding="async" src="media/av/kylebeats.jpg" alt="" onerror="this.remove()"><em class="vf" aria-label="verified"></em></span><b>Kyle Beats</b> · 1.09M subscribers</cite></div>
+        <div class="q"><blockquote><span>“</span>The video quality instantly elevated my brand.<span>”</span></blockquote><cite><span class="cav"><i>K</i><img loading="lazy" decoding="async" src="media/av/kylebeats.jpg" alt="" onerror="this.remove()"><em class="vf" aria-label="verified"></em></span><b>Kyle Beats</b> · 1.09M subscribers</cite></div>
+    <div class="q"><blockquote><span>“</span>Y'all are goated, let's keep it going 🐐🐐🐐<span>”</span></blockquote><cite><span class="cav"><i>N</i><img loading="lazy" decoding="async" src="media/av/nickmira.jpg" alt="" onerror="this.remove()"><em class="vf" aria-label="verified"></em></span><b>Nick Mira</b> · 372K subscribers</cite></div>
     <div class="q"><blockquote><span>“</span>Fast to respond, easy to work with, and great attention to detail.<span>”</span></blockquote><cite><span class="cav"><i>M</i><img loading="lazy" decoding="async" src="media/av/miguel.jpg" alt="" onerror="this.remove()"><em class="vf" aria-label="verified"></em></span><b>Miguel Miranda</b></cite></div>
     <div class="q"><blockquote><span>“</span>Easy to work with, clean edits, and good communication.<span>”</span></blockquote><cite><span class="cav"><i>S</i><img loading="lazy" decoding="async" src="media/av/savant.jpg" alt="" onerror="this.remove()"><em class="vf" aria-label="verified"></em></span><b>Savant</b> · Producer · 120+ videos together</cite></div>
   </div>
   <div class="qdots" id="qdots"><i class="on"></i><i></i><i></i><i></i><i></i><i></i></div>
+<div id="proof"><div class="cases c4"><div class="case igc rv"><div class="hd"><div class="who">Cymatics <span class="plat">Instagram</span></div><div class="gr">≈ 3×</div></div><div class="pair"><div class="pf bf"><span class="tag">Before</span><div class="ig"><div class="top"><div class="av"><i>C</i><img loading="lazy" decoding="async" src="media/av/cymatics.jpg" alt="" onerror="this.remove()"></div><div><div class="un">cymaticsfm</div><div class="st"><b>98K</b><span>followers</span></div></div></div><div class="btns"><span class="fo">Follow</span><span class="ms">Message</span></div></div></div><span class="arr">→</span><div class="pf af"><span class="tag">Today</span><div class="ig"><div class="top"><div class="av"><i>C</i><img loading="lazy" decoding="async" src="media/av/cymatics.jpg" alt="" onerror="this.remove()"></div><div><div class="un">cymaticsfm</div><div class="st"><b>302K</b><span>followers</span></div></div></div><div class="btns"><span class="fo">Follow</span><span class="ms">Message</span></div></div></div></div></div><div class="case ytc rv"><div class="hd"><div class="who">Kyle Beats <span class="plat">YouTube</span></div><div class="gr">≈ 3.5×</div></div><div class="pair"><div class="pf bf"><span class="tag">Before</span><div class="yt"><div class="bn" style="background:url(media/av/kyle-banner.jpg) center/cover"></div><div class="row"><div class="av"><i>K</i><img loading="lazy" decoding="async" src="media/av/kylebeats.jpg" alt="" onerror="this.remove()"></div></div><div class="tx"><div class="h">Kyle Beats</div></div><div class="big">312K</div><div class="tx" style="padding-top:0"><div class="n">subscribers</div></div><div class="sb">Subscribe</div></div></div><span class="arr">→</span><div class="pf af"><span class="tag">Today</span><div class="yt"><div class="bn" style="background:url(media/av/kyle-banner.jpg) center/cover"></div><div class="row"><div class="av"><i>K</i><img loading="lazy" decoding="async" src="media/av/kylebeats.jpg" alt="" onerror="this.remove()"></div></div><div class="tx"><div class="h">Kyle Beats</div></div><div class="big">1.09M</div><div class="tx" style="padding-top:0"><div class="n">subscribers</div></div><div class="sb">Subscribe</div></div></div></div></div><div class="case ytc rv"><div class="hd"><div class="who">Nick Mira <span class="plat">YouTube</span></div><div class="gr">≈ 4.5×</div></div><div class="pair"><div class="pf bf"><span class="tag">Before</span><div class="yt"><div class="bn"></div><div class="row"><div class="av"><i>N</i><img loading="lazy" decoding="async" src="media/av/nickmira.jpg" alt="" onerror="this.remove()"></div></div><div class="tx"><div class="h">Nick Mira</div></div><div class="big">83K</div><div class="tx" style="padding-top:0"><div class="n">subscribers</div></div><div class="sb">Subscribe</div></div></div><span class="arr">→</span><div class="pf af"><span class="tag">Today</span><div class="yt"><div class="bn"></div><div class="row"><div class="av"><i>N</i><img loading="lazy" decoding="async" src="media/av/nickmira.jpg" alt="" onerror="this.remove()"></div></div><div class="tx"><div class="h">Nick Mira</div></div><div class="big">372K</div><div class="tx" style="padding-top:0"><div class="n">subscribers</div></div><div class="sb">Subscribe</div></div></div></div></div><div class="case ytc rv"><div class="hd"><div class="who">Ocean <span class="plat">YouTube</span></div><div class="gr">≈ 3.4×</div></div><div class="pair"><div class="pf bf"><span class="tag">Before</span><div class="yt"><div class="bn" style="background:url(media/av/ocean-banner.jpg) center/cover"></div><div class="row"><div class="av"><i>O</i><img loading="lazy" decoding="async" src="media/av/ocean.jpg" alt="" onerror="this.remove()"></div></div><div class="tx"><div class="h">Ocean</div></div><div class="big">154K</div><div class="tx" style="padding-top:0"><div class="n">subscribers</div></div><div class="sb">Subscribe</div></div></div><span class="arr">→</span><div class="pf af"><span class="tag">Today</span><div class="yt"><div class="bn" style="background:url(media/av/ocean-banner.jpg) center/cover"></div><div class="row"><div class="av"><i>O</i><img loading="lazy" decoding="async" src="media/av/ocean.jpg" alt="" onerror="this.remove()"></div></div><div class="tx"><div class="h">Ocean</div></div><div class="big">518K</div><div class="tx" style="padding-top:0"><div class="n">subscribers</div></div><div class="sb">Subscribe</div></div></div></div></div></div><p class="cnote">Before = when we started working together. Today's numbers are public.</p></div>
 </div></section>
 
 <!-- 10. CTA -->
-<section id="faq"><div class="wrap">
-  <div class="sh rv"><h2>FAQ</h2></div>
-  <div class="faq rv d1">
-    <details><summary>How fast do I get my videos?</summary><p>Clips and thumbnails in 24 to 48 hours. Long-form edits take 1 to 3 days, depending on length.</p></details>
-    <details><summary>How many revisions do I get?</summary><p>Two rounds per video are included. Most edits are approved after the first one.</p></details>
-    <details><summary>What do I need to send you?</summary><p>Just the raw files (a Drive or Dropbox link works) and any notes. We find the best moments, write the hooks and handle the rest.</p></details>
-    <details><summary>Do you only edit podcasts?</summary><p>No. Talking-head videos, interviews, courses, webinars, livestreams: if it's filmed, we can edit it into long-form, Shorts, Reels and TikToks.</p></details>
-    <details><summary>Who owns the videos?</summary><p>You do. Once a video is paid for, it's yours to post, boost or reuse however you want.</p></details>
-    <details><summary>How much does it cost?</summary><p>It depends on how many videos you need each month. Get the free sample first, then we'll send you a simple monthly price on a 15-minute call.</p></details>
-  </div>
-</div></section>
 
-<section id="how"><div class="wrap">
-  <div class="sh rv"><p class="eyebrow">How it works</p><h2><span style="color:var(--red)">Three steps.</span><br>Zero editing on your side.</h2></div>
-  <div class="steps">
-    <div class="step rv"><span class="tm">5 min</span><h3>Drop your recording</h3><p>Upload the raw files to your shared folder, with any notes. That's your whole job.</p></div>
-    <div class="step rv d1"><span class="tm">24–48 h</span><h3>We edit everything</h3><p>The long-form edit, the best moments cut into clips, and the thumbnails, all in your style.</p></div>
-    <div class="step rv d2"><span class="tm">Ready to post</span><h3>You approve and post</h3><p>Review it, ask for changes if you want, then hit publish. Repeat every video.</p></div>
-  </div>
-</div></section>
+
+
 
 <section id="cta">
   <div class="wrap">
     <p class="eyebrow rv" style="color:var(--red2)">Free sample · no commitment</p>
-    <h2 class="rv">See your next video<br><i>edited by us.</i> Free.</h2>
+    <h2 class="rv">See your next video<br>edited by us. <i>Free.</i></h2>
     <p class="rv d1">Send us your channel. Within 24–48 hours you get a clip from one of your recent videos, edited in our style. If you like it, we hop on a 15-minute call. If not, you keep the clip.</p>
     <div class="rv d2" style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
       <a class="btn red js-sample" href="#sample">Request a free sample</a>
@@ -786,5 +942,5 @@ f.addEventListener('submit',async e=>{e.preventDefault();err.textContent='';
  done.querySelectorAll('[data-close]').forEach(x=>x.addEventListener('click',close));
 });})();
 </script>
-<script>(()=>{const vs=document.querySelectorAll('video[data-lazy]');const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){v.play().catch(()=>{})}else{v.pause()}}),{rootMargin:'200px 0px'});vs.forEach(v=>io.observe(v))})();</script></body>
+<script>(()=>{const vs=document.querySelectorAll('video[data-lazy]');const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){v.play().catch(()=>{})}else{v.pause()}}),{rootMargin:'200px 0px'});vs.forEach(v=>io.observe(v))})();</script><script>(function(){const v=document.getElementById('lfAlt');if(!v)return;const L=[['media/ba3/l-edit.mp4','media/ba3/l-edit.jpg'],['media/l9.mp4','media/l9.jpg']];let i=0;v.removeAttribute('loop');v.loop=false;new MutationObserver(()=>{v.loop=false;v.removeAttribute('loop')}).observe(v,{attributes:true,attributeFilter:['loop']});v.addEventListener('ended',()=>{i=(i+1)%L.length;v.src=L[i][0];v.poster=L[i][1];v.play().catch(()=>{})});})();</script><script>(function(){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.25});['week','vs'].forEach(id=>{const el=document.getElementById(id);if(el)io.observe(el)})})();</script></body>
 </html>
