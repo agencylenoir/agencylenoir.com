@@ -794,8 +794,6 @@ footer a{color:inherit;text-decoration:underline}
    <label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required>
    <label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required>
    <label for="f-ch">Link to your channel</label><input id="f-ch" name="channel" type="text" inputmode="url" autocapitalize="off" spellcheck="false" placeholder="e.g. youtube.com/@yourchannel" required>
-   <label>What do you need?</label>
-   <div class="ch"><label><input type="checkbox" name="need" value="Long-form edits"><span>Long-form edits</span></label><label><input type="checkbox" name="need" value="Shorts & clips"><span>Shorts & clips</span></label><label><input type="checkbox" name="need" value="Thumbnails"><span>Thumbnails</span></label><label><input type="checkbox" name="need" value="All of it"><span>All of it</span></label></div>
    <label for="f-vol">How many episodes or videos do you record per month?</label>
    <select id="f-vol" name="volume" required><option value="">Choose one</option><option>1–2</option><option>3–4</option><option>5–8</option><option>9+</option></select>
    <label>If the sample is a fit, are you willing to invest in editing?</label>
@@ -958,7 +956,7 @@ f.addEventListener('submit',async e=>{e.preventDefault();err.textContent='';
  if(!f.checkValidity()){err.textContent='Please fill in your name, email, channel and the questions above.';f.reportValidity();return}
  const fd=new FormData(f);const inv=fd.get('invest'),st=fd.get('start');
  const tier=inv==='Yes'&&st==='This week'?'hot':inv==='Yes'&&st==='In the next few weeks'?'warm':'cold';
- fd.append('needs',fd.getAll('need').join(', '));fd.append('tier',tier);fd.append('_subject','New sample request ('+tier+'): '+fd.get('name'));
+ fd.append('tier',tier);fd.append('_subject','New sample request ('+tier+'): '+fd.get('name'));
  const btn=f.querySelector('.go');btn.disabled=true;btn.textContent='Sending…';
  try{ if(ENDPOINT){const r=await fetch(ENDPOINT,{method:'POST',body:fd,headers:{Accept:'application/json'}});if(!r.ok)throw 0}
   else{const body=[...fd.entries()].filter(([k])=>k!=='need'&&k[0]!=='_').map(([k,v])=>k+': '+v).join('\n');location.href='mailto:hugo@agencylenoir.com?subject='+encodeURIComponent(fd.get('_subject'))+'&body='+encodeURIComponent(body)}
