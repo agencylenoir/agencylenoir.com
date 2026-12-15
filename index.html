@@ -102,6 +102,14 @@ section{position:relative}
 .stack{display:flex;flex-direction:column;gap:0}
 .scard{position:sticky;top:110px;background:var(--card);border:1px solid var(--line);border-radius:28px;padding:clamp(24px,4vw,48px);margin-bottom:22px;display:grid;grid-template-columns:1.1fr 1fr;gap:32px;align-items:center;min-height:56vh;box-shadow:0 20px 60px -40px rgba(28,25,23,.35);transform-origin:top center}
 .scard:nth-child(2){top:130px}.scard:nth-child(3){top:150px}
+.scard:nth-child(4){top:170px}
+.sh p.who{margin-top:14px;font-size:.95rem;font-weight:600;color:var(--ink,#1C1917);letter-spacing:.01em}
+.svis.plan{display:flex;justify-content:center;align-items:center;padding:14px;aspect-ratio:auto !important}
+.plan .pg{font-size:12.5px !important;line-height:1.35 !important;width:min(100%,380px);background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px 8px;box-shadow:0 18px 50px -30px rgba(28,25,23,.45);font-size:14px;line-height:1.45}
+.plan .pg h5{margin:0 0 6px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--red)}
+.plan .row{display:grid;grid-template-columns:62px 1fr;gap:8px;padding:6px 0;border-top:1px solid var(--line)}
+.plan .row b{font-size:12px;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+.plan .row span{color:#1C1917}
 @media(max-width:820px){.scard{grid-template-columns:1fr;min-height:auto}}
 .scard .num{font-size:13px;font-weight:700;color:var(--red);letter-spacing:.12em}
 .scard h3{font-size:clamp(1.8rem,3.6vw,2.8rem);font-weight:800;margin:10px 0 12px}
@@ -347,7 +355,7 @@ figure.q{animation:float 9s ease-in-out infinite}figure.q:nth-child(2){animation
 .cnote{color:var(--muted);font-size:13px;margin-top:14px}
 
 /* services: 3 compact cards side by side */
-.stack{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.stack{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 .scard{position:relative;top:auto!important;min-height:0;margin:0;display:flex;flex-direction:column-reverse;justify-content:flex-end;gap:20px;padding:20px 20px 24px;border-radius:24px}
 .scard h3{font-size:clamp(1.25rem,1.8vw,1.55rem);margin:6px 0 8px}
 .scard p{font-size:.95rem}.scard ul{margin-top:12px;gap:5px;font-size:.92rem}.scard li::before{margin-top:8px}
@@ -651,7 +659,7 @@ footer a{color:inherit;text-decoration:underline}
 <div id="logo" aria-hidden="true"><img src="media/logo-t.png" alt="" width="981" height="316"></div>
 <nav id="nav">
   <a href="#hero" class="slot" aria-label="LeNoir home"></a>
-  <a class="btn red js-sample" href="#sample">Request a free sample</a>
+  <a class="btn red js-sample" href="#sample">Get your free audit</a>
 </nav>
 
 <div class="dhero">
@@ -659,8 +667,8 @@ footer a{color:inherit;text-decoration:underline}
 <section class="hero">
 <div class="eyebrow">LeNoir content studio</div>
 <h1>Film once.<br><span class="hr">Show up every day.</span></h1>
-<p class="sub">We edit your long-form videos, cut them into Shorts, Reels and TikToks, and design the thumbnails. You just film.</p>
-<div class="btns"><a class="b1 js-sample" href="#sample">Request a free sample</a><a class="b2" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ2vEuzrbj2CLIMDn0cIohZMD_zhR89cdT_NKP2IFv8-wVnUUHQqA_9L4y0UJ3g1Mqr1TxNIElcx" target="_blank" rel="noopener">Book a call ›</a></div><p class="assure1">Free · 24–48h · No commitment</p>
+<p class="sub">Content that grows your brand. Whether you record long-form or live on Reels, we plan, edit and package it. You just hit record.</p>
+<div class="btns"><a class="b1 js-sample" href="#sample">Get your free 15-min content audit</a><a class="b2" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ2vEuzrbj2CLIMDn0cIohZMD_zhR89cdT_NKP2IFv8-wVnUUHQqA_9L4y0UJ3g1Mqr1TxNIElcx" target="_blank" rel="noopener">Book a call ›</a></div><p class="assure1">Free · 15 minutes · No commitment</p>
 <div class="dhreel"><div class="dhph s"><video src="media/hero/c12.mp4" poster="media/hero/c12.jpg" autoplay muted loop playsinline preload="metadata"></video></div><div class="dhph mid"><video src="media/hero/ck.mp4" poster="media/hero/ck.jpg" autoplay muted loop playsinline preload="metadata"></video></div><div class="dhph s"><video src="media/hero/v1.mp4" poster="media/hero/v1.jpg" autoplay muted loop playsinline preload="metadata"></video></div></div><div class="dhstats"><div><b>250M+</b><span>views on videos we edited</span></div><div><b>2,000+</b><span>videos edited</span></div><div><b>50+</b><span>happy clients</span></div></div>
 
 </section></div>
@@ -670,8 +678,8 @@ footer a{color:inherit;text-decoration:underline}
     <h1 class="sr" style="position:absolute;left:-9999px">LeNoir, a content studio</h1>
     <div class="hero-sub" id="heroSub">
       <div class="hstats"><div><b>250M+</b><span>views on videos we edited</span></div><div><b>2,000+</b><span>videos edited</span></div><div><b>50+</b><span>happy clients</span></div></div>
-      <p>A content studio. We edit your long-form videos, cut them into Shorts, Reels and TikToks, and design the thumbnails. You just film.</p>
-      <div class="cta"><a class="btn red js-sample" href="#sample">Request a free sample</a><a class="btn ghost" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ2vEuzrbj2CLIMDn0cIohZMD_zhR89cdT_NKP2IFv8-wVnUUHQqA_9L4y0UJ3g1Mqr1TxNIElcx" target="_blank" rel="noopener">Book a call</a></div>
+      <p>Content that grows your brand. Whether you record long-form or live on Reels, we plan, edit and package it. You just hit record.</p>
+      <div class="cta"><a class="btn red js-sample" href="#sample">Get your free 15-min content audit</a><a class="btn ghost" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ2vEuzrbj2CLIMDn0cIohZMD_zhR89cdT_NKP2IFv8-wVnUUHQqA_9L4y0UJ3g1Mqr1TxNIElcx" target="_blank" rel="noopener">Book a call</a></div>
     </div>
     <div id="heroBubbles">
       <div class="bub" style="left:6%;top:16%;--rot:-2deg"><div class="who"><span class="cav sm"><i>S</i><img loading="lazy" decoding="async" src="media/av/cymatics.jpg" alt="" onerror="this.remove()"><em class="vf"></em></span>Steven · CEO, Cymatics</div>“Wish you reached out sooner… game changer 🚀”</div>
@@ -690,7 +698,7 @@ footer a{color:inherit;text-decoration:underline}
 </div></section>
 <!-- 3. SERVICES -->
 <section id="services"><div class="wrap">
-  <div class="sh rv"><p class="eyebrow">What we do</p><h2><span style="color:var(--red)">One recording.</span><br>Everything you need to <span style="color:var(--red)">grow.</span></h2><p>A monthly, done-for-you service. You send the raw files, we send back content that's ready to post.</p></div>
+  <div class="sh rv"><p class="eyebrow">What we do</p><h2><span style="color:var(--red)">One recording.</span><br>Everything you need to <span style="color:var(--red)">grow.</span></h2><p>A monthly, done-for-you service. You send the raw files, we send back content that's ready to post.</p><p class="who">For podcasters, coaches, consultants, founders, business owners and short-form creators.</p></div>
   <div class="stack">
     <article class="scard">
       <div><span class="num">01</span><h3>Long-form edits</h3><p>Your entire video, tightened and polished so people stay to the end.</p>
@@ -707,6 +715,11 @@ footer a{color:inherit;text-decoration:underline}
         <ul><li>Thumbnails for every upload</li><li>Titles and captions written for you</li><li>Variations to test</li></ul></div>
       <div class="svis t drift s3"><img loading="lazy" decoding="async" src="thumbs/M1jy3XbTGkM.jpg" alt="" width="480" height="270"><img loading="lazy" decoding="async" src="thumbs/1h3euIdZdPs.jpg" alt="" width="480" height="270"><img loading="lazy" decoding="async" src="thumbs/15mSA7lfbBs.jpg" alt="" width="480" height="270"><img loading="lazy" decoding="async" src="thumbs/FNb22MRe3-c.jpg" alt="" width="480" height="270"></div>
     </article>
+    <article class="scard">
+      <div><span class="num">04</span><h3>Planning &amp; scripts</h3><p>Short on time, or not sure what to film? We plan it for you.</p>
+        <ul><li>Weekly content plan built around your audience</li><li>Hooks and scripts written for you</li><li>A shot list for every recording day</li></ul></div>
+      <div class="svis plan drift"><div class="pg"><h5>This week's plan</h5><div class="row"><b>Hook</b><span>"The one mistake costing you clients"</span></div><div class="row"><b>Script</b><span>3 beats, 40 seconds, ends on a question</span></div><div class="row"><b>Shots</b><span>Desk A-roll, walk-and-talk, close-up</span></div><div class="row"><b>Post</b><span>Mon 9:00 · Reels, Shorts, TikTok</span></div></div></div>
+    </article>
   </div>
 </div></section>
 
@@ -718,7 +731,7 @@ footer a{color:inherit;text-decoration:underline}
 <div class="cal"><div class="day"><h4>Mon<span>5+ posts</span></h4><div class="slot" style="transition-delay:0.00s"><div class="th" style="background-image:url(media/fr/f1.jpg)"></div><small><b>9:00</b>YouTube Shorts</small></div><div class="slot" style="transition-delay:0.06s"><div class="th" style="background-image:url(media/fr/f7.jpg)"></div><small><b>13:00</b>Instagram Reels</small></div><div class="slot" style="transition-delay:0.12s"><div class="th" style="background-image:url(media/fr/f4.jpg)"></div><small><b>19:00</b>TikTok</small></div><div class="more">+</div></div><div class="day"><h4>Tue<span>5+ posts</span></h4><div class="slot" style="transition-delay:0.18s"><div class="th" style="background-image:url(media/fr/f13.jpg)"></div><small><b>9:00</b>YouTube Shorts</small></div><div class="slot" style="transition-delay:0.24s"><div class="th" style="background-image:url(media/fr/f10.jpg)"></div><small><b>13:00</b>Instagram Reels</small></div><div class="slot" style="transition-delay:0.30s"><div class="th" style="background-image:url(media/fr/f16.jpg)"></div><small><b>19:00</b>TikTok</small></div><div class="more">+</div></div><div class="day"><h4>Wed<span>5+ posts</span></h4><div class="slot" style="transition-delay:0.36s"><div class="th" style="background-image:url(media/fr/f22.jpg)"></div><small><b>9:00</b>YouTube Shorts</small></div><div class="slot" style="transition-delay:0.42s"><div class="th" style="background-image:url(media/fr/f19.jpg)"></div><small><b>13:00</b>Instagram Reels</small></div><div class="slot" style="transition-delay:0.48s"><div class="th" style="background-image:url(media/fr/f25.jpg)"></div><small><b>19:00</b>TikTok</small></div><div class="more">+</div></div><div class="day"><h4>Thu<span>5+ posts</span></h4><div class="slot" style="transition-delay:0.54s"><div class="th" style="background-image:url(media/fr/f28.jpg)"></div><small><b>9:00</b>YouTube Shorts</small></div><div class="slot" style="transition-delay:0.60s"><div class="th" style="background-image:url(media/fr/f2.jpg)"></div><small><b>13:00</b>Instagram Reels</small></div><div class="slot" style="transition-delay:0.66s"><div class="th" style="background-image:url(media/fr/f8.jpg)"></div><small><b>19:00</b>TikTok</small></div><div class="more">+</div></div><div class="day"><h4>Fri<span>5+ posts</span></h4><div class="slot" style="transition-delay:0.72s"><div class="th" style="background-image:url(media/fr/f5.jpg)"></div><small><b>9:00</b>YouTube Shorts</small></div><div class="slot" style="transition-delay:0.78s"><div class="th" style="background-image:url(media/fr/f14.jpg)"></div><small><b>13:00</b>Instagram Reels</small></div><div class="slot" style="transition-delay:0.84s"><div class="th" style="background-image:url(media/fr/f11.jpg)"></div><small><b>19:00</b>TikTok</small></div><div class="more">+</div></div><div class="day"><h4>Sat<span>5+ posts</span></h4><div class="slot" style="transition-delay:0.90s"><div class="th" style="background-image:url(media/fr/f17.jpg)"></div><small><b>9:00</b>YouTube Shorts</small></div><div class="slot" style="transition-delay:0.96s"><div class="th" style="background-image:url(media/fr/f23.jpg)"></div><small><b>13:00</b>Instagram Reels</small></div><div class="slot" style="transition-delay:1.02s"><div class="th" style="background-image:url(media/fr/f20.jpg)"></div><small><b>19:00</b>TikTok</small></div><div class="more">+</div></div><div class="day"><h4>Sun<span>5+ posts</span></h4><div class="slot" style="transition-delay:1.08s"><div class="th" style="background-image:url(media/fr/f26.jpg)"></div><small><b>9:00</b>YouTube Shorts</small></div><div class="slot" style="transition-delay:1.14s"><div class="th" style="background-image:url(media/fr/f29.jpg)"></div><small><b>13:00</b>Instagram Reels</small></div><div class="slot" style="transition-delay:1.20s"><div class="th" style="background-image:url(media/fr/f3.jpg)"></div><small><b>19:00</b>TikTok</small></div><div class="more">+</div></div></div>
 <div id="vs" class="vsin"><div class="cols"><div class="col"><h4>A typical editor <b>5–10</b></h4><div class="grid"><i style="background-image:url(media/fr/f6.jpg);transition-delay:0.00s"></i><i style="background-image:url(media/fr/f29.jpg);transition-delay:0.08s"></i><i style="background-image:url(media/fr/f24.jpg);transition-delay:0.16s"></i><i style="background-image:url(media/fr/f21.jpg);transition-delay:0.24s"></i><i style="background-image:url(media/fr/f1.jpg);transition-delay:0.32s"></i><i style="background-image:url(media/fr/f31.jpg);transition-delay:0.40s"></i><i style="background-image:url(media/fr/f10.jpg);transition-delay:0.48s"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i><i class="e"></i></div><p>A handful of clips. Posted once. Hope it lands.</p></div><div class="vsb">VS</div><div class="col us"><h4><img src="media/logo-w-s.png" alt="LeNoir"><b>40+</b></h4><div class="grid"><i style="background-image:url(media/fr/f10.jpg);transition-delay:0.00s"></i><i style="background-image:url(media/fr/f21.jpg);transition-delay:0.03s"></i><i style="background-image:url(media/fr/f2.jpg);transition-delay:0.06s"></i><i style="background-image:url(media/fr/f9.jpg);transition-delay:0.09s"></i><i style="background-image:url(media/fr/f6.jpg);transition-delay:0.12s"></i><i style="background-image:url(media/fr/f16.jpg);transition-delay:0.15s"></i><i style="background-image:url(media/fr/f41.jpg);transition-delay:0.18s"></i><i style="background-image:url(media/fr/f28.jpg);transition-delay:0.21s"></i><i style="background-image:url(media/fr/f11.jpg);transition-delay:0.24s"></i><i style="background-image:url(media/fr/f19.jpg);transition-delay:0.27s"></i><i style="background-image:url(media/fr/f29.jpg);transition-delay:0.30s"></i><i style="background-image:url(media/fr/f4.jpg);transition-delay:0.33s"></i><i style="background-image:url(media/fr/f20.jpg);transition-delay:0.36s"></i><i style="background-image:url(media/fr/f12.jpg);transition-delay:0.39s"></i><i style="background-image:url(media/fr/f14.jpg);transition-delay:0.42s"></i><i style="background-image:url(media/fr/f26.jpg);transition-delay:0.45s"></i><i style="background-image:url(media/fr/f30.jpg);transition-delay:0.48s"></i><i style="background-image:url(media/fr/f23.jpg);transition-delay:0.51s"></i><i style="background-image:url(media/fr/f17.jpg);transition-delay:0.54s"></i><i style="background-image:url(media/fr/f36.jpg);transition-delay:0.57s"></i><i style="background-image:url(media/fr/f5.jpg);transition-delay:0.60s"></i><i style="background-image:url(media/fr/f39.jpg);transition-delay:0.63s"></i><i style="background-image:url(media/fr/f25.jpg);transition-delay:0.66s"></i><i style="background-image:url(media/fr/f31.jpg);transition-delay:0.69s"></i><i style="background-image:url(media/fr/f35.jpg);transition-delay:0.72s"></i><i style="background-image:url(media/fr/f18.jpg);transition-delay:0.75s"></i><i style="background-image:url(media/fr/f45.jpg);transition-delay:0.78s"></i><i style="background-image:url(media/fr/f33.jpg);transition-delay:0.81s"></i><i style="background-image:url(media/fr/f24.jpg);transition-delay:0.84s"></i><i style="background-image:url(media/fr/f8.jpg);transition-delay:0.87s"></i><i style="background-image:url(media/fr/f32.jpg);transition-delay:0.90s"></i><i style="background-image:url(media/fr/f42.jpg);transition-delay:0.93s"></i><i style="background-image:url(media/fr/f15.jpg);transition-delay:0.96s"></i><i style="background-image:url(media/fr/f44.jpg);transition-delay:0.99s"></i><i style="background-image:url(media/fr/f37.jpg);transition-delay:1.02s"></i><i style="background-image:url(media/fr/f1.jpg);transition-delay:1.05s"></i><i style="background-image:url(media/fr/f13.jpg);transition-delay:1.08s"></i><i style="background-image:url(media/fr/f27.jpg);transition-delay:1.11s"></i><i style="background-image:url(media/fr/f38.jpg);transition-delay:1.14s"></i><i style="background-image:url(media/fr/f40.jpg);transition-delay:1.17s"></i></div><p>Every strong moment, cut several ways. We test and double down on what wins.</p></div></div>
 </div><div class="src"><div class="lf" style="background-image:url(media/ba3/l-edit.jpg)"></div><div class="arrow">→</div><p>All from one 1-hour recording.<span>35 posts across 3 platforms. Plus the full long-form edit and the thumbnail.</span></p></div>
-<div class="wkcta"><a class="b1 js-sample" href="#sample">Request a free sample</a><p class="assure1">Free · 24–48h · No commitment</p></div></section>
+<div class="wkcta"><a class="b1 js-sample" href="#sample">Get your free 15-min content audit</a><p class="assure1">Free · 15 minutes · No commitment</p></div></section>
 <section id="volume">
   <div class="stick">
     <div class="vfx" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div><canvas id="voldots"></canvas></div>
@@ -774,14 +787,14 @@ footer a{color:inherit;text-decoration:underline}
 
 <section id="cta">
   <div class="wrap">
-    <p class="eyebrow rv" style="color:var(--red2)">Free sample · no commitment</p>
-    <h2 class="rv">See your next video<br>edited by us. <i>Free.</i></h2>
-    <p class="rv d1">Send us your channel. Within 24–48 hours you get a clip from one of your recent videos, edited in our style. If you like it, we hop on a 15-minute call. If not, you keep the clip.</p>
+    <p class="eyebrow rv" style="color:var(--red2)">Free content audit · 15 minutes</p>
+    <h2 class="rv">See what's holding<br>your content back. <i>Free.</i></h2>
+    <p class="rv d1">Send us your channel and socials. On a 15-minute call we walk you through what we'd change: hooks, packaging, editing and posting volume. You keep the notes either way.</p>
     <div class="rv d2" style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
-      <a class="btn red js-sample" href="#sample">Request a free sample</a>
+      <a class="btn red js-sample" href="#sample">Get your free 15-min content audit</a>
       <a class="btn ghost" style="color:#fff;box-shadow:inset 0 0 0 1px #57534E" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ2vEuzrbj2CLIMDn0cIohZMD_zhR89cdT_NKP2IFv8-wVnUUHQqA_9L4y0UJ3g1Mqr1TxNIElcx" target="_blank" rel="noopener">Book a call instead</a>
     </div>
-    <ul class="rv d3 assure"><li>A real clip from your channel</li><li>Ready in 24–48 hours</li><li>Free for qualified creators</li></ul>
+    <ul class="rv d3 assure"><li>A real look at your content</li><li>15 minutes, on Google Meet</li><li>The notes are yours to keep</li></ul>
   </div>
 </section>
 
@@ -789,20 +802,20 @@ footer a{color:inherit;text-decoration:underline}
  <div class="box">
   <button class="x" type="button" aria-label="Close">×</button>
   <form id="smf" novalidate>
-   <h3 id="smt">Request a free sample</h3>
-   <p class="sub">Takes 1 minute. Free for qualified creators.</p>
+   <h3 id="smt">Get your free content audit</h3>
+   <p class="sub">Takes 1 minute. Free for qualified creators and business owners.</p>
    <label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required>
    <label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required>
-   <label for="f-ch">Link to your channel</label><input id="f-ch" name="channel" type="text" inputmode="url" autocapitalize="off" spellcheck="false" placeholder="e.g. youtube.com/@yourchannel" required>
+   <label for="f-ch">Your channel or socials</label><input id="f-ch" name="channel" type="text" inputmode="url" autocapitalize="off" spellcheck="false" placeholder="e.g. youtube.com/@you, instagram.com/you" required>
    <label for="f-vol">How many episodes or videos do you record per month?</label>
    <select id="f-vol" name="volume" required><option value="">Choose one</option><option>1–2</option><option>3–4</option><option>5–8</option><option>9+</option></select>
-   <label>If the sample is a fit, are you willing to invest in editing?</label>
+   <label>If it's a fit, are you willing to invest in your content?</label>
    <div class="ch"><label><input type="radio" name="invest" value="Yes" required><span>Yes</span></label><label><input type="radio" name="invest" value="No"><span>No</span></label></div>
    <label>If it's a fit, when would you want to start?</label>
    <div class="ch"><label><input type="radio" name="start" value="This week" required><span>This week</span></label><label><input type="radio" name="start" value="In the next few weeks"><span>In the next few weeks</span></label><label><input type="radio" name="start" value="Just exploring"><span>Just exploring</span></label></div>
-   <label for="f-raw">Link to a raw recording for your sample <span class="opt">(optional)</span></label><input id="f-raw" name="raw" type="text" inputmode="url" autocapitalize="off" spellcheck="false" placeholder="Drive, Dropbox or YouTube link">
-   <button class="btn red go" type="submit">Get my free sample</button>
-   <p class="consent">By sending this, you agree to our <a href="privacy.html" target="_blank" rel="noopener">Privacy Policy</a>. We only use your details to send your sample and talk about working together.</p>
+   <label for="f-raw">Anything else we should look at? <span class="opt">(optional)</span></label><input id="f-raw" name="raw" type="text" inputmode="url" autocapitalize="off" spellcheck="false" placeholder="A video, a profile or a link">
+   <button class="btn red go" type="submit">Get my free audit</button>
+   <p class="consent">By sending this, you agree to our <a href="privacy.html" target="_blank" rel="noopener">Privacy Policy</a>. We only use your details to prepare your audit and talk about working together.</p>
    <div class="err" id="smerr" role="alert"></div>
   </form>
   <div class="done" id="smdone" hidden></div>
@@ -960,11 +973,11 @@ f.addEventListener('submit',async e=>{e.preventDefault();err.textContent='';
  const btn=f.querySelector('.go');btn.disabled=true;btn.textContent='Sending…';
  try{ if(ENDPOINT){const r=await fetch(ENDPOINT,{method:'POST',body:fd,headers:{Accept:'application/json'}});if(!r.ok)throw 0}
   else{const body=[...fd.entries()].filter(([k])=>k!=='need'&&k[0]!=='_').map(([k,v])=>k+': '+v).join('\n');location.href='mailto:hugo@agencylenoir.com?subject='+encodeURIComponent(fd.get('_subject'))+'&body='+encodeURIComponent(body)}
- }catch(_){btn.disabled=false;btn.textContent='Get my free sample';err.textContent='Something went wrong. Please try again or email hugo@agencylenoir.com.';return}
+ }catch(_){btn.disabled=false;btn.textContent='Get my free audit';err.textContent='Something went wrong. Please try again or email hugo@agencylenoir.com.';return}
  f.hidden=true;done.hidden=false;
- done.innerHTML= tier==='hot'?'<div class="ic">✓</div><h3>You qualify. Let\'s talk.</h3><p>Pick a 15-minute slot below. We\'ll have your sample ready for the call.</p><a class="btn red" href="'+CAL+'" target="_blank" rel="noopener">Book your call</a>'
- : tier==='warm'?'<div class="ic">✓</div><h3>Request received.</h3><p>We\'ll edit a sample from your channel and send it to your inbox within 24–48 hours.</p><button class="btn ghost" type="button" data-close>Back to the site</button>'
- : '<div class="ic">✓</div><h3>Thanks, we got it.</h3><p>Have a look at what we\'ve done for other creators. When you\'re ready to start, come back and we\'ll make your sample.</p><a class="btn red" href="#ba" data-close>See the work</a>';
+ done.innerHTML= tier==='hot'?'<div class="ic">✓</div><h3>You qualify. Let\'s talk.</h3><p>Pick a 15-minute slot below. We\'ll have your audit ready for the call.</p><a class="btn red" href="'+CAL+'" target="_blank" rel="noopener">Book your audit</a>'
+ : tier==='warm'?'<div class="ic">✓</div><h3>Request received.</h3><p>We\'ll look at your content and email you within 24 hours to set up your audit.</p><button class="btn ghost" type="button" data-close>Back to the site</button>'
+ : '<div class="ic">✓</div><h3>Thanks, we got it.</h3><p>Have a look at what we\'ve done for other creators. When you\'re ready to start, come back and we\'ll do your audit.</p><a class="btn red" href="#ba" data-close>See the work</a>';
  done.querySelectorAll('[data-close]').forEach(x=>x.addEventListener('click',close));
 });})();
 </script>
