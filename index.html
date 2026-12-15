@@ -355,7 +355,9 @@ figure.q{animation:float 9s ease-in-out infinite}figure.q:nth-child(2){animation
 .cnote{color:var(--muted);font-size:13px;margin-top:14px}
 
 /* services: 3 compact cards side by side */
-.stack{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.stack{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+@media(min-width:1101px){#services .wrap{max-width:min(1400px,94vw)}}
+@media(max-width:1100px) and (min-width:901px){.stack{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .scard{position:relative;top:auto!important;min-height:0;margin:0;display:flex;flex-direction:column-reverse;justify-content:flex-end;gap:20px;padding:20px 20px 24px;border-radius:24px}
 .scard h3{font-size:clamp(1.25rem,1.8vw,1.55rem);margin:6px 0 8px}
 .scard p{font-size:.95rem}.scard ul{margin-top:12px;gap:5px;font-size:.92rem}.scard li::before{margin-top:8px}
@@ -585,6 +587,7 @@ body>*:last-child{background:#141416}
 #vs .col h4 b{font-size:56px!important}
 #vs .col h4 img{height:46px;display:block}
 #proof{margin-top:64px}
+@media(min-width:1101px){#proof .cases.c4{width:min(1400px,94vw);margin-left:calc(50% - min(700px,47vw))}#proof .case{zoom:.78!important}}
 #proof .pstats{display:flex;justify-content:center;gap:clamp(28px,6vw,88px);padding:0 0 44px}
 #proof .pstats div{text-align:center}
 #proof .pstats b{display:block;color:#e2564a;font-size:clamp(2.4rem,4.4vw,3.6rem);font-weight:800;letter-spacing:-.045em;line-height:1.05}
@@ -698,7 +701,7 @@ footer a{color:inherit;text-decoration:underline}
 </div></section>
 <!-- 3. SERVICES -->
 <section id="services"><div class="wrap">
-  <div class="sh rv"><p class="eyebrow">What we do</p><h2><span style="color:var(--red)">One recording.</span><br>Everything you need to <span style="color:var(--red)">grow.</span></h2><p>A monthly, done-for-you service. You send the raw files, we send back content that's ready to post.</p><p class="who">For podcasters, coaches, consultants, founders, business owners and short-form creators.</p></div>
+  <div class="sh rv"><p class="eyebrow">What we do</p><h2><span style="color:var(--red)">One recording.</span><br>Everything you need to <span style="color:var(--red)">grow.</span></h2></div>
   <div class="stack">
     <article class="scard">
       <div><span class="num">01</span><h3>Long-form edits</h3><p>Your entire video, tightened and polished so people stay to the end.</p>
